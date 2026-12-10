@@ -18,7 +18,8 @@
    - Xifratge: Deixa AES-256.
    - Contrasenya: Genera una contrasenya forta.
 
-   > [!NOTE] : **MOLT IMPORTANT**: Desa aquesta contrasenya en un gestor de contrasenyes o en paper. Sense ella, no podràs recuperar les dades.
+   > [!NOTE]
+   > **MOLT IMPORTANT**: Desa aquesta contrasenya en un gestor de contrasenyes o en paper. Sense ella, no podràs recuperar les dades.
 
 3. Pas 2: Destí
    - Tipus d'emmagatzematge: Unitat o carpeta local.
