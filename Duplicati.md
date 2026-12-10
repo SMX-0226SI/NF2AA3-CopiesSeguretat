@@ -18,8 +18,9 @@
    - Xifratge: Deixa AES-256.
    - Contrasenya: Genera una contrasenya forta.
 
-   > [!NOTE]
-   > **MOLT IMPORTANT**: Desa aquesta contrasenya en un gestor de contrasenyes o en paper. Sense ella, no podràs recuperar les dades.
+   > [!WARNING]
+   >
+   > Desa aquesta contrasenya en un gestor de contrasenyes o en paper. Sense ella, no podràs recuperar les dades.
 
 3. Pas 2: Destí
    - Tipus d'emmagatzematge: Unitat o carpeta local.
@@ -60,9 +61,3 @@
     - Mida del volum: 50MB (per defecte està bé).
     - Retenció de còpies: Selecciona "Retenció intel·ligent de còpies de seguretat" (guarda una cada hora les últimes 24h, una diària la setmana següent, etc., per estalviar espai).
     - Desa la configuració.
-
-## Material de suport
-
-1. [Duplicati](https://www.duplicati.com/)
-
-2. J. Ripoll, "Còpies de seguretat amb Duplicati", Maig del 2021. disponible a: [https://javierripoll.es/2021/05/02/copias-de-seguridad-decentes-en-tu-casa/](https://javierripoll.es/2021/05/02/copias-de-seguridad-decentes-en-tu-casa/)
