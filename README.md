@@ -93,6 +93,7 @@ Ara passaràs a automatitzar el procés de les còpies utilitzant uns scripts b�
 ## Materials i enllaços de suport
 
 - [Duplicati](https://www.duplicati.com/)
+- J. Ripoll, "Còpies de seguretat amb Duplicati", Maig del 2021. disponible a: [https://javierripoll.es/2021/05/02/copias-de-seguridad-decentes-en-tu-casa/](https://javierripoll.es/2021/05/02/copias-de-seguridad-decentes-en-tu-casa/)
 - [Duplicity](https://duplicity.gitlab.io)
 - [Duplicty man pages](http://manpages.ubuntu.com/manpages/trusty/man1/duplicity.1.html)
 - [WaytoIT. Creando archivos de prueba con fsutil](https://waytoit.wordpress.com/2015/03/15/creando-archivos-con-fsutil/)
