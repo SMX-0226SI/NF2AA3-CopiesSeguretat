@@ -63,3 +63,6 @@ Documenteu el procediment de instal·lació de Duplicati, la configuració dels 
 - J. Ripoll, "Còpies de seguretat amb Duplicati", Maig del 2021. disponible a: [https://javierripoll.es/2021/05/02/copias-de-seguridad-decentes-en-tu-casa/](https://javierripoll.es/2021/05/02/copias-de-seguridad-decentes-en-tu-casa/)
 
 - [WaytoIT. Creando archivos de prueba con fsutil](https://waytoit.wordpress.com/2015/03/15/creando-archivos-con-fsutil/)
+
+> [!NOTE]
+> Información útil que los usuarios deben conocer, incluso al leer por encima.
