@@ -18,9 +18,6 @@
    - Xifratge: Deixa AES-256.
    - Contrasenya: Genera una contrasenya forta.
 
-   > [!CAUTION]
-   > MOLT IMPORTANT: Desa aquesta contrasenya en un gestor de contrasenyes o en paper. Sense ella, no podràs recuperar les dades.
-
 3. Pas 2: Destí
    - Tipus d'emmagatzematge: Unitat o carpeta local.
    - Ruta de la carpeta: Navega i selecciona el segon disc que has afegit (per exemple, D:\Backups\DuplicatiLocal).
@@ -36,3 +33,6 @@
     - Mida del volum: 50MB (per defecte està bé).
     - Retenció de còpies: Selecciona "Retenció intel·ligent de còpies de seguretat" (guarda una cada hora les últimes 24h, una diària la setmana següent, etc., per estalviar espai).
     - Desa la configuració.
+
+> [!CAUTION]
+> MOLT IMPORTANT: Desa aquesta contrasenya en un gestor de contrasenyes o en paper. Sense ella, no podràs recuperar les dades.
