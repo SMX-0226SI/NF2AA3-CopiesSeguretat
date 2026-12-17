@@ -2,6 +2,18 @@
 
 ## Presentació de l'activitat
 
+<figure>
+  <img 
+    src="https://images.pexels.com/photos/38117126/pexels-photo-38117126.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" 
+    alt="Primer plano de la pantalla de transferencia de datos con teclado" 
+    loading="lazy"
+    style="max-width: 100%; height: auto;"
+  >
+  <figcaption>
+    Foto de <a href="https://www.pexels.com/es-es/foto/primer-plano-de-la-pantalla-de-transferencia-de-datos-con-teclado-38117126/" target="_blank" rel="noopener noreferrer">Rafael Minguet Delgado en Pexels</a>
+  </figcaption>
+</figure>
+
 ### Introducció al cas
 
 A la tasca anterior heu dissenyat una política de còpies de seguretat pel nostre nou client "Muntatges i Serveis Tècnics SL". Ara toca passar a l’acció i portar a la pràctica l’estudi anterior. El client demana que s’elaborin unes guies tècniques amb proves de concepte per tal que el seu personal estigui qualificat per implantar el pla de còpies de seguretat.
