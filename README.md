@@ -10,7 +10,7 @@
     style="max-width: 100%; height: auto;"
   >
   <figcaption>
-    Foto de <a href="https://www.pexels.com/es-es/foto/primer-plano-de-la-pantalla-de-transferencia-de-datos-con-teclado-38117126/" target="_blank" rel="noopener noreferrer">Rafael Minguet Delgado en Pexels</a>
+    Foto de <a href="https://www.pexels.com/es-es/foto/primer-plano-de-la-pantalla-de-transferencia-de-datos-con-teclado-38117126/" target="_blank" rel="noopener noreferrer">Rafael Minguet Delgado a Pexels</a>
   </figcaption>
 </figure>
 
